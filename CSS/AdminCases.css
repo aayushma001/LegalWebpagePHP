@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f6f8;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Wider sidebar */
+.sidebar {
+  width: 280px;
+  background-color: #1d3557;
+  color: white;
+  padding: 20px;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar nav ul li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.sidebar nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem; /* bigger text */
+  display: flex;
+  align-items: center;
+  gap: 20px; /* more space between icon and text */
+  padding: 16px 20px; /* more padding */
+  border-radius: 10px;
+  transition: background 0.3s, transform 0.2s, padding 0.3s;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.sidebar nav ul li a img {
+  width: 28px; /* bigger icon */
+  height: 28px;
+}
+
+.sidebar nav ul li a:hover {
+  background: #2a9d8f;
+  transform: scale(1.08); /* slightly larger on hover */
+  padding-left: 24px;
+}
+
+/* Expanded glowing logo */
+.sidebar-logo {
+  width: 220px;
+  height: auto;
+  display: block;
+  margin-bottom: 40px;
+
+  /* Multiple white glow layers for high contrast */
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.9))
+          drop-shadow(0 0 12px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 12px rgba(255, 255, 255, 0.8))
+          drop-shadow(0 0 18px rgba(255, 255, 255, 0.6))
+          drop-shadow(0 0 25px rgba(255, 255, 255, 0.4));
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+.DASH{
+  background-color: #2a9d8f;
+  border-radius: 10px;
+}
+.container {
+  flex-grow: 1;
+  padding: 40px;
+  background-color: #fff;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.case-form {
+  background-color: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.case-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.case-form input[type="text"],
+.case-form textarea,
+.case-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.case-form button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.case-form button:hover {
+  background-color: #0097a7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background-color: #f1f1f1;
+}
+
+table td img {
+  cursor: pointer;
+  transition: transform 0.2s;
+
+}
+
+table td img:hover {
+  transform: scale(1.1);
+}

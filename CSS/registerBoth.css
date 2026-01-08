@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  transition: all 0.5s ease;
+}
+
+.image-panel {
+  flex: 1;
+  background-color: #1d3d8f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  height: 840px; /* Ensures full screen height */
+}
+
+
+.image-panel img {
+  width: 105%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.form-panel {
+  flex: 0.7;
+  background-color: #f9f9f9;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.toggle-switch {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: #ccc;
+  border-radius: 24px;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #1d3d8f;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 170px;
+}
+
+h1 {
+  font-size: 45px;
+  color: #1d3d8f;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="file"] {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 14px;
+  background-color: #1d3d8f;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #142b6b;
+}
+
+.register {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.register a {
+  color: #1d3d8f;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}
+/* Fix logo positioning */
+.logo {
+  text-align: center;
+  margin-top: 100px; /* add spacing from top */
+  /* margin-bottom: 20px; */
+}
+
+/* Adjust logo image size */
+.logo img {
+  width: 150px;
+  height: auto;
+}
+
+/* Reduce register text size and spacing */
+.register {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* Align file inputs in same row */
+.file-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.file-row input[type="file"] {
+  flex: 1;
+  min-width: 120px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .image-panel {
+    flex: none;
+    height: 40%;
+  }
+
+  .form-panel {
+    flex: none;
+    padding: 20px;
+  }
+
+  .file-row {
+    flex-direction: column;
+  }
+}
+
+
+
